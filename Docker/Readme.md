@@ -8,7 +8,7 @@
 sudo apt update
 sudo apt install mysql-client-core-8.0 -y
 cd /home/ubuntu/
-git clone https://github.com/abhipraydhoble/studentapplication.git
+git clone https://github.com/Alpesh-Rajendra/studentapplication.git
 sudo apt update -y
 sudo apt install docker.io  -y
 sudo systemctl start docker
